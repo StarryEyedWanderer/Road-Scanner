@@ -1,5 +1,11 @@
 # Road Scanner | What information survives?
 
+**Experiment 002** now uses [NGSolve and Netgen for a three-dimensional
+eddy-current study](fem/README.md). Run `bash fem.sh full` and collect
+`results/fem-full/fem-results.zip`. The earlier benchmark below is unchanged.
+
+## Experiment 001 | Synthetic signal benchmark
+
 Numerical experiments for a sub-2-meter observation window at 80 mph.
 These are **synthetic material and signal tests**, with no measured vehicle data.
 A finite observation window, a metal sheet and a background are studied separately.
